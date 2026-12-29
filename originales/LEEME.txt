@@ -1,0 +1,1 @@
+Pon aquí las fotos originales (.jpg/.png) y ejecuta: npm run imagenes
