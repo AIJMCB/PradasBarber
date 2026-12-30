@@ -1,0 +1,44 @@
+[
+  {
+    "imagen": "/img/cera.webp",
+    "alt": "Envase de cera mate",
+    "nombre": "Cera mate",
+    "precio": "12 €",
+    "descripcion": "Fijación fuerte y acabado natural. Se retira con agua."
+  },
+  {
+    "imagen": "/img/pomada.webp",
+    "alt": "Envase de pomada brillo",
+    "nombre": "Pomada brillo",
+    "precio": "13 €",
+    "descripcion": "Peinados clásicos con brillo y fijación media."
+  },
+  {
+    "imagen": "/img/aceite.webp",
+    "alt": "Envase de aceite de barba",
+    "nombre": "Aceite de barba",
+    "precio": "10 €",
+    "descripcion": "Hidrata la piel y suaviza el pelo de la barba."
+  },
+  {
+    "imagen": "/img/champu.webp",
+    "alt": "Envase de champú",
+    "nombre": "Champú",
+    "precio": "9 €",
+    "descripcion": "Limpieza diaria para cabello y barba."
+  },
+  {
+    "imagen": "/img/balsamo.webp",
+    "alt": "Envase de bálsamo",
+    "nombre": "Bálsamo",
+    "precio": "11 €",
+    "descripcion": "Da forma a la barba y reduce el encrespamiento."
+  },
+  {
+    "imagen": "/img/polvo.webp",
+    "alt": "Envase de polvo texturizante",
+    "nombre": "Polvo texturizante",
+    "precio": "12 €",
+    "descripcion": "Volumen y textura sin apelmazar."
+  }
+]

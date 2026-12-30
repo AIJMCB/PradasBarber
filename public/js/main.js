@@ -27,12 +27,50 @@ document.querySelectorAll('[data-cookies]').forEach((b) => b.addEventListener('c
 }));
 document.querySelectorAll('[data-anio]').forEach((e) => (e.textContent = new Date().getFullYear()));
 
-// Tarjetas giratorias
-document.querySelectorAll('.tarjeta').forEach((t) => t.addEventListener('click', () => {
-  const girada = t.getAttribute('aria-pressed') !== 'true';
-  t.setAttribute('aria-pressed', girada);
-  t.querySelector('.frente').setAttribute('aria-hidden', girada);
-  t.querySelector('.dorso').setAttribute('aria-hidden', !girada);
+// Productos y trabajos desde JSON
+function crear(etiqueta, props = {}, ...hijos) {
+  const el = Object.assign(document.createElement(etiqueta), props);
+  el.append(...hijos);
+  return el;
+}
+const foto = (d, alto) => crear('img', { src: d.imagen, alt: d.alt, width: alto === 600 ? 600 : 800, height: alto, loading: 'lazy' });
+
+function tarjeta(p) {
+  const frente = crear('span', { className: 'cara frente' }, foto(p, 600), crear('strong', {}, p.nombre), crear('span', {}, p.precio));
+  const dorso = crear('span', { className: 'cara dorso' }, crear('strong', {}, p.nombre), crear('span', {}, p.descripcion), crear('span', {}, p.precio));
+  dorso.setAttribute('aria-hidden', 'true');
+  const boton = crear('button', { type: 'button', className: 'tarjeta' }, frente, dorso);
+  boton.setAttribute('aria-pressed', 'false');
+  boton.addEventListener('click', () => {
+    const girada = boton.getAttribute('aria-pressed') !== 'true';
+    boton.setAttribute('aria-pressed', girada);
+    frente.setAttribute('aria-hidden', girada);
+    dorso.setAttribute('aria-hidden', !girada);
+  });
+  return crear('li', {}, boton);
+}
+
+const trabajo = (t) => crear('li', {}, crear('figure', {}, foto(t, 1000), crear('figcaption', {}, t.titulo)));
+
+async function pintar(seccion, plantilla) {
+  const lista = $(`#${seccion} .rejilla`);
+  if (!lista) return;
+  try {
+    const r = await fetch(`/data/${seccion}.json`);
+    if (!r.ok) throw new Error(r.status);
+    lista.append(...(await r.json()).map(plantilla));
+  } catch (e) {
+    console.error(seccion, e);
+    lista.append(crear('li', {}, 'No se pudo cargar el contenido.'));
+  }
+}
+pintar('productos', tarjeta);
+pintar('trabajos', trabajo);
+
+// Carruseles de productos y trabajos
+document.querySelectorAll('[data-deslizar]').forEach((b) => b.addEventListener('click', () => {
+  const lista = b.closest('section').querySelector('.rejilla');
+  lista.scrollBy({ left: Number(b.dataset.deslizar) * lista.clientWidth * 0.8 });
 }));
 
 // Vídeos de pago

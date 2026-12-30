@@ -50,6 +50,7 @@
   <body>
     <a class="saltar" href="#contenido">Saltar al contenido</a>
     <header class="portada">
+<video class="fondo" src="/video/corte.mp4" autoplay muted loop playsinline aria-hidden="true"></video>      </video>
       <h1>Pradas Barber</h1>
       <p>
         Somos una barbería de barrio en Puente Genil. Cortes clásicos y
@@ -65,206 +66,19 @@
       <section id="productos">
         <h2>Productos</h2>
         <p>Toca una tarjeta para ver su descripción. Venta en el local.</p>
-        <ul class="rejilla">
-          <li>
-            <button class="tarjeta" aria-pressed="false">
-              <span class="cara frente"
-                ><img
-                  src="/img/cera.webp"
-                  alt="Envase de cera mate"
-                  width="600"
-                  height="600"
-                  loading="lazy"
-                  decoding="async"
-                /><strong>Cera mate</strong><span>12 €</span></span
-              >
-              <span class="cara dorso" aria-hidden="true"
-                ><strong>Cera mate</strong
-                ><span
-                  >Fijación fuerte y acabado natural. Se retira con agua.</span
-                ><span>12 €</span></span
-              >
-            </button>
-          </li>
-          <li>
-            <button class="tarjeta" aria-pressed="false">
-              <span class="cara frente"
-                ><img
-                  src="/img/pomada.webp"
-                  alt="Envase de pomada brillo"
-                  width="600"
-                  height="600"
-                  loading="lazy"
-                  decoding="async"
-                /><strong>Pomada brillo</strong><span>13 €</span></span
-              >
-              <span class="cara dorso" aria-hidden="true"
-                ><strong>Pomada brillo</strong
-                ><span>Peinados clásicos con brillo y fijación media.</span
-                ><span>13 €</span></span
-              >
-            </button>
-          </li>
-          <li>
-            <button class="tarjeta" aria-pressed="false">
-              <span class="cara frente"
-                ><img
-                  src="/img/aceite.webp"
-                  alt="Envase de aceite de barba"
-                  width="600"
-                  height="600"
-                  loading="lazy"
-                  decoding="async"
-                /><strong>Aceite de barba</strong><span>10 €</span></span
-              >
-              <span class="cara dorso" aria-hidden="true"
-                ><strong>Aceite de barba</strong
-                ><span>Hidrata la piel y suaviza el pelo de la barba.</span
-                ><span>10 €</span></span
-              >
-            </button>
-          </li>
-          <li>
-            <button class="tarjeta" aria-pressed="false">
-              <span class="cara frente"
-                ><img
-                  src="/img/champu.webp"
-                  alt="Envase de champú"
-                  width="600"
-                  height="600"
-                  loading="lazy"
-                  decoding="async"
-                /><strong>Champú</strong><span>9 €</span></span
-              >
-              <span class="cara dorso" aria-hidden="true"
-                ><strong>Champú</strong
-                ><span>Limpieza diaria para cabello y barba.</span
-                ><span>9 €</span></span
-              >
-            </button>
-          </li>
-          <li>
-            <button class="tarjeta" aria-pressed="false">
-              <span class="cara frente"
-                ><img
-                  src="/img/balsamo.webp"
-                  alt="Envase de bálsamo"
-                  width="600"
-                  height="600"
-                  loading="lazy"
-                  decoding="async"
-                /><strong>Bálsamo</strong><span>11 €</span></span
-              >
-              <span class="cara dorso" aria-hidden="true"
-                ><strong>Bálsamo</strong
-                ><span>Da forma a la barba y reduce el encrespamiento.</span
-                ><span>11 €</span></span
-              >
-            </button>
-          </li>
-          <li>
-            <button class="tarjeta" aria-pressed="false">
-              <span class="cara frente"
-                ><img
-                  src="/img/polvo.webp"
-                  alt="Envase de polvo texturizante"
-                  width="600"
-                  height="600"
-                  loading="lazy"
-                  decoding="async"
-                /><strong>Polvo texturizante</strong><span>12 €</span></span
-              >
-              <span class="cara dorso" aria-hidden="true"
-                ><strong>Polvo texturizante</strong
-                ><span>Volumen y textura sin apelmazar.</span
-                ><span>12 €</span></span
-              >
-            </button>
-          </li>
-        </ul>
+        <ul class="rejilla"></ul>
+        <div class="controles">
+          <button type="button" class="btn sec" data-deslizar="-1">Anterior</button>
+          <button type="button" class="btn sec" data-deslizar="1">Siguiente</button>
+        </div>
       </section>
       <section id="trabajos">
         <h2>Cortes y trabajos</h2>
-        <ul class="rejilla">
-          <li>
-            <figure>
-              <img
-                src="/img/degradado.webp"
-                alt="Degradado (fade) realizado en la barbería"
-                width="800"
-                height="1000"
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption>Degradado (fade)</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <img
-                src="/img/clasico.webp"
-                alt="Corte clásico a tijera realizado en la barbería"
-                width="800"
-                height="1000"
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption>Corte clásico a tijera</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <img
-                src="/img/crop.webp"
-                alt="Crop texturizado realizado en la barbería"
-                width="800"
-                height="1000"
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption>Crop texturizado</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <img
-                src="/img/tupe.webp"
-                alt="Tupé realizado en la barbería"
-                width="800"
-                height="1000"
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption>Tupé</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <img
-                src="/img/barba.webp"
-                alt="Arreglo de barba realizado en la barbería"
-                width="800"
-                height="1000"
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption>Arreglo de barba</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <img
-                src="/img/local.webp"
-                alt="Interior de la barbería"
-                width="800"
-                height="1000"
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption>Nuestro local</figcaption>
-            </figure>
-          </li>
-        </ul>
+        <ul class="rejilla"></ul>
+        <div class="controles">
+          <button type="button" class="btn sec" data-deslizar="-1">Anterior</button>
+          <button type="button" class="btn sec" data-deslizar="1">Siguiente</button>
+        </div>
       </section>
       <section id="videos">
         <h2>Vídeos</h2>

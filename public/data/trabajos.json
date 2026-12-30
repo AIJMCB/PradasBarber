@@ -1,0 +1,32 @@
+[
+  {
+    "imagen": "/img/degradado.webp",
+    "alt": "Degradado (fade) realizado en la barbería",
+    "titulo": "Degradado (fade)"
+  },
+  {
+    "imagen": "/img/clasico.webp",
+    "alt": "Corte clásico a tijera realizado en la barbería",
+    "titulo": "Corte clásico a tijera"
+  },
+  {
+    "imagen": "/img/crop.webp",
+    "alt": "Crop texturizado realizado en la barbería",
+    "titulo": "Crop texturizado"
+  },
+  {
+    "imagen": "/img/tupe.webp",
+    "alt": "Tupé realizado en la barbería",
+    "titulo": "Tupé"
+  },
+  {
+    "imagen": "/img/barba.webp",
+    "alt": "Arreglo de barba realizado en la barbería",
+    "titulo": "Arreglo de barba"
+  },
+  {
+    "imagen": "/img/local.webp",
+    "alt": "Interior de la barbería",
+    "titulo": "Nuestro local"
+  }
+]

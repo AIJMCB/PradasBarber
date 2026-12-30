@@ -72,7 +72,26 @@ h2 {
     justify-content: center;
     text-align: center;
     padding: 2rem 1rem;
-    background: radial-gradient(circle at top, #3a3129, var(--fondo) 70%)
+    position: relative;
+    isolation: isolate;
+    overflow: hidden
+}
+
+.portada .fondo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2
+}
+
+.portada::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgb(0 0 0 / .6);
+    z-index: -1
 }
 
 .portada h1 {
@@ -135,10 +154,23 @@ footer,
 
 .rejilla {
     list-style: none;
-    padding: 0;
-    display: grid;
+    padding: .5rem 0;
+    display: flex;
     gap: 1rem;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr))
+    overflow-x: auto;
+    scroll-snap-type: x mandatory
+}
+
+.rejilla > li {
+    flex: 0 0 min(80%, 16rem);
+    scroll-snap-align: start
+}
+
+.controles {
+    display: flex;
+    justify-content: center;
+    gap: .75rem;
+    margin-top: .5rem
 }
 
 .tarjeta {
